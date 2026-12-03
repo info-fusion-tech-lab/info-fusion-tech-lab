@@ -13,7 +13,7 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=info-fusion-tech-lab&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-  <a href="https://github.com/info-fusionn-tech-lab?tab=followers"><img src="https://img.shields.io/github/followers/info-fusionn-tech-lab?style=flat&logo=github&label=Followers" alt="Followers" /></a>
+  <a href="https://github.com/info-fusion-tech-lab?tab=followers"><img src="https://img.shields.io/github/followers/info-fusion-tech-lab?style=flat&logo=github&label=Followers" alt="Followers" /></a>
 </p>
 
 ---
